@@ -225,5 +225,3 @@ Drop:
 if it's too easy → you're not digging deep enough
 ```
 
-
-Tinggal upload ke rep
